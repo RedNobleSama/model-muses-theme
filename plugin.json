@@ -1,0 +1,8 @@
+{
+  "name": "model-muses-theme",
+  "displayName": "Model Muses",
+  "version": "1.1.0",
+  "description": "基于 saya-ch/model-muses 仓库打造的 AI 大模型拟人皮肤全家桶：含「群像夜城 HUD」「Gemini Carbon 幻彩碳纤终端」「Claude 鎏金手稿 Galgame 对话框」3 大重工旗舰样板（双翼全彩实景 + 动态画框/雨丝/扫光/余烬阅读视窗 + 高辨识度发光壳体）及全部 10 大系列、20 套深浅双模式预设。",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/saya-ch/model-muses"
+}

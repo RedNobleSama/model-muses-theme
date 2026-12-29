@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="edgeLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#4338ca" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#b45309" stop-opacity="0.16"/>
+      <stop offset="80%" stop-color="#3730a3" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4338ca" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pulseA {
+      0%, 100% { opacity: 0.20; }
+      50% { opacity: 0.72; }
+    }
+    @keyframes pulseB {
+      0%, 100% { opacity: 0.16; }
+      50% { opacity: 0.64; }
+    }
+    .p1 { animation: pulseA 5.2s ease-in-out infinite; }
+    .p2 { animation: pulseB 6.6s ease-in-out 1.5s infinite; }
+    .p3 { animation: pulseA 5.9s ease-in-out 2.9s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .p1, .p2, .p3 { animation: none; opacity: 0.45; }
+    }
+  </style>
+  <!-- Reading-column hairline borders -->
+  <rect x="0" y="0" width="1.2" height="100%" fill="url(#edgeLine)"/>
+  <rect x="100%" y="0" width="1.2" height="100%" transform="translate(-1.2, 0)" fill="url(#edgeLine)"/>
+  <!-- Left edge anchored motifs (distortion-free at any column width) -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 80 900" preserveAspectRatio="xMinYMid meet">
+    <!-- Auspicious cloud (祥云) minimal curl & folding-fan arc -->
+    <path class="p1" d="M8 124 C8 117 15 114 20 118 C24 113 32 116 32 123 C32 128 27 131 22 131 L12 131 C8 131 6 127 8 124 Z" fill="none" stroke="url(#g1)" stroke-width="1.2"/>
+    <path class="p2" d="M10 350 A18 18 0 0 1 32 336" fill="none" stroke="#b45309" stroke-width="1.2"/>
+    <path class="p2" d="M14 356 A12 12 0 0 1 28 346" fill="none" stroke="#4338ca" stroke-width="1"/>
+    <rect class="p3" x="13" y="548" width="10" height="10" transform="rotate(45 18 553)" fill="none" stroke="#b45309" stroke-width="1.2"/>
+    <circle class="p1" cx="18" cy="744" r="2.3" fill="#4338ca"/>
+  </svg>
+  <!-- Right edge anchored motifs -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 80 900" preserveAspectRatio="xMaxYMid meet">
+    <rect class="p2" x="57" y="168" width="10" height="10" transform="rotate(45 62 173)" fill="none" stroke="#b45309" stroke-width="1.2"/>
+    <path class="p1" d="M48 446 C48 439 55 436 60 440 C64 435 72 438 72 445 C72 450 67 453 62 453 L52 453 C48 453 46 449 48 446 Z" fill="none" stroke="url(#g1)" stroke-width="1.2"/>
+    <path class="p3" d="M70 676 A18 18 0 0 0 48 662" fill="none" stroke="#b45309" stroke-width="1.2"/>
+    <circle class="p2" cx="62" cy="780" r="2.1" fill="#4338ca"/>
+  </svg>
+</svg>

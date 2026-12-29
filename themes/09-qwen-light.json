@@ -1,0 +1,62 @@
+{
+  "id": "09-qwen-light",
+  "label": "Muse · Qwen",
+  "mode": "light",
+  "seeds": {
+    "background": "#f5f7fe",
+    "foreground": "#1a1f3d",
+    "primary": "#4338ca",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#9a3412",
+    "sidebar": "#ebeefc",
+    "sidebarStrong": "#dfe4fa",
+    "card": "#ffffff",
+    "cardStrong": "#fbfcff",
+    "homeGlow": "#4f46e52b",
+    "border": "#4338ca22",
+    "borderStrong": "#4338ca48",
+    "cardBorder": "#4338ca2c",
+    "cardBorderStrong": "#4338ca56",
+    "link": "#3730a3",
+    "success": "#047857",
+    "warning": "#a16207",
+    "error": "#be123c"
+  },
+  "syntax": {
+    "comment": "#5b648a",
+    "punctuation": "#495275",
+    "property": "#4338ca",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#3730a3",
+    "constant": "#a16207",
+    "number": "#b45309",
+    "string": "#047857",
+    "attrName": "#92400e",
+    "builtin": "#0369a1",
+    "operator": "#6d28d9",
+    "variable": "#1a1f3d",
+    "attrValue": "#0f766e",
+    "keyword": "#4338ca",
+    "function": "#1d4ed8",
+    "className": "#92400e",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-09-qwen-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.93
+    },
+    "chat": {
+      "src": "assets/chat-09-qwen-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.2
+    },
+    "chatColumn": {
+      "src": "assets/col-09-qwen-light.svg",
+      "rendering": "auto",
+      "opacity": 0.84
+    }
+  }
+}

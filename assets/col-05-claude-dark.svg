@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="glassPane" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#160e09" stop-opacity="0"/>
+      <stop offset="2.4%" stop-color="#160e09" stop-opacity="0.52"/>
+      <stop offset="7.5%" stop-color="#160e09" stop-opacity="0.78"/>
+      <stop offset="92.5%" stop-color="#160e09" stop-opacity="0.78"/>
+      <stop offset="97.6%" stop-color="#160e09" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#160e09" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gildedRail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5c26b" stop-opacity="0.95"/>
+      <stop offset="25%" stop-color="#f08c4b" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#f5c26b" stop-opacity="0.92"/>
+      <stop offset="75%" stop-color="#f08c4b" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#f5c26b" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="gildedTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5c26b" stop-opacity="0.95"/>
+      <stop offset="25%" stop-color="#f08c4b" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#f5c26b" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#f08c4b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f5c26b" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5c26b" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#f08c4b" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#f08c4b" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Fine Classical Parchment Crosshatch Weave -->
+    <pattern id="parchmentGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16 L16 0 M-4 4 L4 -4 M12 20 L20 12" stroke="#f5c26b" stroke-width="0.6" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes candleBreathe {
+      0%, 100% { opacity: 0.48; transform: scale(0.95); }
+      40% { opacity: 0.96; transform: scale(1.06); }
+      70% { opacity: 0.72; transform: scale(1.0); }
+    }
+    @keyframes emberRise {
+      0% { transform: translate(0px, 60px); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.75; }
+      100% { transform: translate(10px, -220px); opacity: 0; }
+    }
+    @keyframes sealSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .candle { transform-box: fill-box; transform-origin: center; animation: candleBreathe 4.6s ease-in-out infinite; }
+    .candle2 { transform-box: fill-box; transform-origin: center; animation: candleBreathe 5.4s ease-in-out 1.7s infinite; }
+    .ember1 { animation: emberRise 7.2s ease-in-out infinite; }
+    .ember2 { animation: emberRise 8.8s ease-in-out 2.5s infinite; }
+    .ember3 { animation: emberRise 6.4s ease-in-out 4.1s infinite; }
+    .seal { transform-box: fill-box; transform-origin: center; animation: sealSpin 36s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .candle, .candle2, .ember1, .ember2, .ember3, .seal { animation: none; opacity: 0.55; }
+    }
+  </style>
+
+  <!-- 1. Warm Manuscript Reading Glass + Subtle Parchment Crosshatch -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#glassPane)"/>
+  <rect x="1.5%" y="0" width="97%" height="100%" fill="url(#parchmentGrid)"/>
+
+  <!-- 2. Double-Beveled Gilded Illuminated-Manuscript Frame Rails (mitered cleanly to corner scrolls) -->
+  <rect x="8" y="9%" width="2.2" height="82%" fill="url(#gildedRail)"/>
+  <rect x="14" y="8%" width="0.9" height="84%" fill="#f5c26b" fill-opacity="0.48"/>
+  <rect x="100%" y="9%" width="2.2" height="82%" transform="translate(-10.2, 0)" fill="url(#gildedRail)"/>
+  <rect x="100%" y="8%" width="0.9" height="84%" transform="translate(-14.9, 0)" fill="#f5c26b" fill-opacity="0.48"/>
+
+  <!-- Top & Bottom Gilded Picture-Frame Rails -->
+  <rect x="10%" y="8" width="80%" height="1.8" fill="url(#gildedTop)"/>
+  <rect x="9%" y="13" width="82%" height="0.8" fill="#f5c26b" fill-opacity="0.45"/>
+  <rect x="10%" y="100%" width="80%" height="1.8" transform="translate(0, -9.8)" fill="url(#gildedTop)"/>
+  <rect x="9%" y="100%" width="82%" height="0.8" transform="translate(0, -14.0)" fill="#f5c26b" fill-opacity="0.45"/>
+
+  <!-- 3. TOP-CENTER Delicate Manuscript Chapter Crest (Sleek Galgame Header with generous spacing) -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 600 900" preserveAspectRatio="xMidYMin meet">
+    <path d="M180 13 Q202 13 214 21 L386 21 Q398 13 420 13" fill="#160e09" fill-opacity="0.92" stroke="#f5c26b" stroke-width="1.15"/>
+    <polygon points="218,14 222,10 226,14 222,18" fill="#f08c4b"/>
+    <polygon points="374,14 378,10 382,14 378,18" fill="#f08c4b"/>
+    <text x="300" y="16.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="8.6" letter-spacing="2.6" fill="#f5c26b" fill-opacity="0.94">FOLIO V · CLAUDE</text>
+  </svg>
+
+  <!-- 4. BOTTOM-CENTER Matching Filigree Finial -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 600 900" preserveAspectRatio="xMidYMax meet">
+    <path d="M245 887 L292 887 M308 887 L355 887" stroke="#f5c26b" stroke-width="1.2"/>
+    <polygon points="300,880 307,887 300,894 293,887" fill="#f08c4b" fill-opacity="0.85" stroke="#f5c26b" stroke-width="1"/>
+  </svg>
+
+  <!-- 5. TOP-LEFT Ornate Victorian/Classical Filigree Corner + Lantern Glow -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 220 900" preserveAspectRatio="xMinYMin meet">
+    <circle class="candle" cx="28" cy="28" r="56" fill="url(#lanternGlow)"/>
+    <!-- Ornate corner scroll frame -->
+    <path d="M8 94 L8 18 C8 11 11 8 18 8 L96 8" fill="none" stroke="#f5c26b" stroke-width="2.4"/>
+    <path d="M14 78 L14 22 C14 16 16 14 22 14 L78 14" fill="none" stroke="#f08c4b" stroke-width="1.2"/>
+    <!-- Botanical Art-Nouveau scroll curls -->
+    <path d="M14 58 C24 54 32 42 30 30 C28 22 20 22 20 28 C20 34 28 36 34 30 C42 22 52 14 66 14" fill="none" stroke="#f5c26b" stroke-width="1.35"/>
+    <path d="M14 38 C22 38 28 46 24 54" fill="none" stroke="#f08c4b" stroke-width="1.0" stroke-opacity="0.75"/>
+    <!-- Wax-seal starburst rivet -->
+    <circle cx="24" cy="24" r="6.5" fill="#fb7185" fill-opacity="0.28" stroke="#f5c26b" stroke-width="1.2"/>
+    <g class="seal" stroke="#f5c26b" stroke-width="1.1" stroke-linecap="round">
+      <line x1="24" y1="19" x2="24" y2="29"/><line x1="19" y1="24" x2="29" y2="24"/>
+      <line x1="20.5" y1="20.5" x2="27.5" y2="27.5"/><line x1="27.5" y1="20.5" x2="20.5" y2="27.5"/>
+    </g>
+  </svg>
+
+  <!-- 6. TOP-RIGHT Ornate Classical Filigree Corner + Lantern Glow -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 220 900" preserveAspectRatio="xMaxYMin meet">
+    <circle class="candle2" cx="192" cy="28" r="56" fill="url(#lanternGlow)"/>
+    <path d="M212 94 L212 18 C212 11 209 8 202 8 L124 8" fill="none" stroke="#f5c26b" stroke-width="2.4"/>
+    <path d="M206 78 L206 22 C206 16 204 14 198 14 L142 14" fill="none" stroke="#f08c4b" stroke-width="1.2"/>
+    <path d="M206 58 C196 54 188 42 190 30 C192 22 200 22 200 28 C200 34 192 36 186 30 C178 22 168 14 154 14" fill="none" stroke="#f5c26b" stroke-width="1.35"/>
+    <circle cx="196" cy="24" r="6.5" fill="#fb7185" fill-opacity="0.28" stroke="#f5c26b" stroke-width="1.2"/>
+    <g class="seal" stroke="#f5c26b" stroke-width="1.1" stroke-linecap="round">
+      <line x1="196" y1="19" x2="196" y2="29"/><line x1="191" y1="24" x2="201" y2="24"/>
+      <line x1="192.5" y1="20.5" x2="199.5" y2="27.5"/><line x1="199.5" y1="20.5" x2="192.5" y2="27.5"/>
+    </g>
+  </svg>
+
+  <!-- 7. BOTTOM-LEFT Ornate Filigree Corner -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 220 900" preserveAspectRatio="xMinYMax meet">
+    <path d="M8 806 L8 882 C8 889 11 892 18 892 L96 892" fill="none" stroke="#f5c26b" stroke-width="2.4"/>
+    <path d="M14 822 L14 878 C14 884 16 886 22 886 L78 886" fill="none" stroke="#f08c4b" stroke-width="1.2"/>
+    <path d="M14 842 C24 846 32 858 30 870 C28 878 20 878 20 872 C20 866 28 864 34 870 C42 878 52 886 66 886" fill="none" stroke="#f5c26b" stroke-width="1.35"/>
+    <polygon points="24,869 30,876 24,883 18,876" fill="#f5c26b" fill-opacity="0.72"/>
+  </svg>
+
+  <!-- 8. BOTTOM-RIGHT Ornate Filigree Corner -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 220 900" preserveAspectRatio="xMaxYMax meet">
+    <path d="M212 806 L212 882 C212 889 209 892 202 892 L124 892" fill="none" stroke="#f5c26b" stroke-width="2.4"/>
+    <path d="M206 822 L206 878 C206 884 204 886 198 886 L142 886" fill="none" stroke="#f08c4b" stroke-width="1.2"/>
+    <path d="M206 842 C196 846 188 858 190 870 C192 878 200 878 200 872 C200 866 192 864 186 870 C178 878 168 886 154 886" fill="none" stroke="#f5c26b" stroke-width="1.35"/>
+    <polygon points="196,869 202,876 196,883 190,876" fill="#f5c26b" fill-opacity="0.72"/>
+  </svg>
+
+  <!-- 9. LEFT Gutter Floating Candlelight Embers & Illuminated Beads -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 120 900" preserveAspectRatio="xMinYMid meet">
+    <!-- Gilded beaded divider accents along vertical rail -->
+    <polygon points="14,292 19,300 14,308 9,300" fill="#f5c26b" fill-opacity="0.82"/>
+    <circle cx="14" cy="450" r="4.5" fill="none" stroke="#f5c26b" stroke-width="1.2"/>
+    <circle cx="14" cy="450" r="1.8" fill="#f08c4b"/>
+    <polygon points="14,592 19,600 14,608 9,600" fill="#f5c26b" fill-opacity="0.82"/>
+    <!-- Rising warm golden candlelight embers -->
+    <circle class="ember1" cx="26" cy="360" r="2.6" fill="#fde68a"/>
+    <circle class="ember2" cx="34" cy="580" r="2.1" fill="#f08c4b"/>
+    <circle class="ember3" cx="22" cy="760" r="2.8" fill="#f5c26b"/>
+  </svg>
+
+  <!-- 10. RIGHT Gutter Floating Candlelight Embers & Illuminated Beads -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 120 900" preserveAspectRatio="xMaxYMid meet">
+    <polygon points="106,292 111,300 106,308 101,300" fill="#f5c26b" fill-opacity="0.82"/>
+    <circle cx="106" cy="450" r="4.5" fill="none" stroke="#f5c26b" stroke-width="1.2"/>
+    <circle cx="106" cy="450" r="1.8" fill="#f08c4b"/>
+    <polygon points="106,592 111,600 106,608 101,600" fill="#f5c26b" fill-opacity="0.82"/>
+    <circle class="ember2" cx="94" cy="380" r="2.6" fill="#f5c26b"/>
+    <circle class="ember3" cx="86" cy="600" r="2.0" fill="#fde68a"/>
+    <circle class="ember1" cx="96" cy="780" r="2.5" fill="#f08c4b"/>
+  </svg>
+</svg>

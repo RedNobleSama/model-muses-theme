@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="glassPane" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070a11" stop-opacity="0"/>
+      <stop offset="2.4%" stop-color="#070a11" stop-opacity="0.52"/>
+      <stop offset="7.5%" stop-color="#070a11" stop-opacity="0.79"/>
+      <stop offset="92.5%" stop-color="#070a11" stop-opacity="0.79"/>
+      <stop offset="97.6%" stop-color="#070a11" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#070a11" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Holographic iridescent rainbow rail gradient ("五彩斑斓的黑"!) -->
+    <linearGradient id="holoRail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="25%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="75%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="holoTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="30%" stop-color="#c084fc"/>
+      <stop offset="65%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="leftHoloAura" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="45%" stop-color="#c084fc" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightHoloAura" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.26"/>
+      <stop offset="45%" stop-color="#c084fc" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="laserBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.14"/>
+      <stop offset="85%" stop-color="#f472b6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Authentic Hexagonal Carbon-Fiber Micro-Mesh Pattern -->
+    <pattern id="carbonHex" width="24" height="20.8" patternUnits="userSpaceOnUse">
+      <path d="M6 0 L18 0 L24 10.4 L18 20.8 L6 20.8 L0 10.4 Z" fill="none" stroke="#38bdf8" stroke-width="0.65" stroke-opacity="0.065"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes scanDown {
+      0% { transform: translateY(-20px); opacity: 0; }
+      10% { opacity: 0.9; }
+      90% { opacity: 0.85; }
+      100% { transform: translateY(960px); opacity: 0; }
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes prismPulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.98; }
+    }
+    @keyframes shardFloat {
+      0% { transform: translateY(14px); opacity: 0.25; }
+      50% { transform: translateY(-14px); opacity: 0.92; }
+      100% { transform: translateY(14px); opacity: 0.25; }
+    }
+    .scanLine { animation: scanDown 9.5s linear infinite; }
+    .spinHex { transform-box: fill-box; transform-origin: center; animation: slowSpin 26s linear infinite; }
+    .spinRev { transform-box: fill-box; transform-origin: center; animation: slowSpin 20s linear reverse infinite; }
+    .pGlow1 { animation: prismPulse 4.2s ease-in-out infinite; }
+    .pGlow2 { animation: prismPulse 5.4s ease-in-out 1.6s infinite; }
+    .shardA { animation: shardFloat 6.2s ease-in-out infinite; }
+    .shardB { animation: shardFloat 7.4s ease-in-out 2.1s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .scanLine, .spinHex, .spinRev, .pGlow1, .pGlow2, .shardA, .shardB { animation: none; opacity: 0.55; }
+    }
+  </style>
+
+  <!-- 1. Frosted Reading Panel + Carbon Hex Lattice inside Side Gutters -->
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#glassPane)"/>
+  <rect x="0" y="0" width="46" height="100%" fill="url(#carbonHex)"/>
+  <rect x="100%" y="0" width="46" height="100%" transform="translate(-46, 0)" fill="url(#carbonHex)"/>
+
+  <!-- 2. Iridescent Holographic Edge Auras + Slow Optical Scanline -->
+  <rect x="0" y="0" width="28" height="100%" fill="url(#leftHoloAura)"/>
+  <rect x="100%" y="0" width="28" height="100%" transform="translate(-28, 0)" fill="url(#rightHoloAura)"/>
+  <rect class="scanLine" x="2%" y="0" width="96%" height="2.2" fill="url(#laserBeam)"/>
+
+  <!-- 3. Dual Prismatic Spectrum Frame Rails (cleanly joined to corner brackets) -->
+  <rect x="6" y="9%" width="2.8" height="82%" fill="url(#holoRail)" fill-opacity="0.88"/>
+  <rect x="13" y="8%" width="0.9" height="84%" fill="#38bdf8" fill-opacity="0.42"/>
+  <rect x="100%" y="9%" width="2.8" height="82%" transform="translate(-8.8, 0)" fill="url(#holoRail)" fill-opacity="0.88"/>
+  <rect x="100%" y="8%" width="0.9" height="84%" transform="translate(-13.9, 0)" fill="#f472b6" fill-opacity="0.42"/>
+  <rect x="12%" y="6" width="76%" height="1.8" fill="url(#holoTop)" fill-opacity="0.78"/>
+  <rect x="12%" y="100%" width="76%" height="1.8" transform="translate(0, -7.8)" fill="url(#holoTop)" fill-opacity="0.68"/>
+
+  <!-- 4. TOP-LEFT Hexagonal Tactical Bracket + Rotating CH4 Carbon Reticle -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 260 900" preserveAspectRatio="xMinYMin meet">
+    <path d="M6 88 L6 18 L18 6 L130 6" fill="none" stroke="url(#holoTop)" stroke-width="2.8"/>
+    <path d="M13 72 L13 22 L22 13 L94 13" fill="none" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.7"/>
+    <!-- Rotating hexagon radar badge -->
+    <g class="spinHex">
+      <polygon points="30,22 39,27 39,37 30,42 21,37 21,27" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+      <line x1="30" y1="22" x2="30" y2="17" stroke="#f472b6" stroke-width="1.2"/>
+      <line x1="30" y1="42" x2="30" y2="47" stroke="#facc15" stroke-width="1.2"/>
+    </g>
+    <circle class="pGlow1" cx="30" cy="32" r="2.6" fill="#c084fc"/>
+    <text x="46" y="30" font-family="Menlo, Monaco, monospace" font-size="8.5" letter-spacing="1.6" fill="#38bdf8" fill-opacity="0.88">CARBON.C12 // CH4</text>
+    <text x="46" y="41" font-family="Menlo, Monaco, monospace" font-size="7.2" letter-spacing="1.4" fill="#c084fc" fill-opacity="0.72">HOLO.OPTICS // ACTIVE</text>
+  </svg>
+
+  <!-- 5. TOP-RIGHT Hexagonal Tactical Bracket + Diamond Facet Icon -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 260 900" preserveAspectRatio="xMaxYMin meet">
+    <path d="M254 88 L254 18 L242 6 L130 6" fill="none" stroke="url(#holoTop)" stroke-width="2.8"/>
+    <path d="M247 72 L247 22 L238 13 L166 13" fill="none" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.7"/>
+    <g class="spinRev">
+      <polygon points="230,20 240,32 230,44 220,32" fill="none" stroke="#f472b6" stroke-width="1.4"/>
+      <polygon points="230,25 235,32 230,39 225,32" fill="#facc15" fill-opacity="0.45"/>
+    </g>
+    <text x="214" y="30" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="8.5" letter-spacing="1.5" fill="#f472b6" fill-opacity="0.88">GEMINI.03</text>
+    <text x="214" y="41" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="7.2" letter-spacing="1.4" fill="#facc15" fill-opacity="0.75">SPECTRUM // 100%</text>
+  </svg>
+
+  <!-- 6. BOTTOM-LEFT Optical Bench Bracket -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 260 900" preserveAspectRatio="xMinYMax meet">
+    <path d="M6 812 L6 882 L18 894 L130 894" fill="none" stroke="url(#holoTop)" stroke-width="2.8"/>
+    <polygon points="24,864 33,869 33,879 24,884 15,879 15,869" fill="#38bdf8" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.2"/>
+    <polygon points="40,872 47,876 47,884 40,888 33,884 33,876" fill="#c084fc" fill-opacity="0.22" stroke="#c084fc" stroke-width="1.1"/>
+  </svg>
+
+  <!-- 7. BOTTOM-RIGHT Optical Bench Bracket -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 260 900" preserveAspectRatio="xMaxYMax meet">
+    <path d="M254 812 L254 882 L242 894 L130 894" fill="none" stroke="url(#holoTop)" stroke-width="2.8"/>
+    <polygon points="236,864 245,869 245,879 236,884 227,879 227,869" fill="#f472b6" fill-opacity="0.22" stroke="#f472b6" stroke-width="1.2"/>
+    <polygon points="220,872 227,876 227,884 220,888 213,884 213,876" fill="#facc15" fill-opacity="0.22" stroke="#facc15" stroke-width="1.1"/>
+  </svg>
+
+  <!-- 8. LEFT Gutter Floating Iridescent Diamond Prisms & Benzene Nodes -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 120 900" preserveAspectRatio="xMinYMid meet">
+    <g class="shardA">
+      <polygon points="24,200 35,206 35,219 24,225 13,219 13,206" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.4"/>
+      <polygon points="24,225 35,231 35,244 24,250 13,244 13,231" fill="none" stroke="#c084fc" stroke-width="1.1"/>
+      <circle cx="24" cy="212.5" r="2.2" fill="#facc15"/>
+    </g>
+    <g class="shardB">
+      <polygon points="24,442 33,458 24,474 15,458" fill="url(#holoRail)" fill-opacity="0.58"/>
+      <line x1="24" y1="482" x2="24" y2="544" stroke="#f472b6" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.55"/>
+    </g>
+    <path class="pGlow2" d="M24 662 Q26 673 37 675 Q26 677 24 688 Q22 677 11 675 Q22 673 24 662 Z" fill="#34d399"/>
+  </svg>
+
+  <!-- 9. RIGHT Gutter Floating Iridescent Diamond Prisms & Benzene Nodes -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 120 900" preserveAspectRatio="xMaxYMid meet">
+    <g class="shardB">
+      <polygon points="96,238 105,254 96,270 87,254" fill="url(#holoRail)" fill-opacity="0.58"/>
+      <line x1="96" y1="278" x2="96" y2="338" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 5" stroke-opacity="0.55"/>
+    </g>
+    <g class="shardA">
+      <polygon points="96,490 107,496 107,509 96,515 85,509 85,496" fill="#f472b6" fill-opacity="0.14" stroke="#f472b6" stroke-width="1.4"/>
+      <polygon points="96,515 107,521 107,534 96,540 85,534 85,521" fill="none" stroke="#facc15" stroke-width="1.1"/>
+      <circle cx="96" cy="502.5" r="2.2" fill="#38bdf8"/>
+    </g>
+    <path class="pGlow1" d="M96 680 Q98 691 109 693 Q98 695 96 706 Q94 695 83 693 Q94 691 96 680 Z" fill="#facc15"/>
+  </svg>
+</svg>

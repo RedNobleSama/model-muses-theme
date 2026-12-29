@@ -1,0 +1,62 @@
+{
+  "id": "02-gemini-dark",
+  "label": "Muse · Gemini",
+  "mode": "dark",
+  "seeds": {
+    "background": "#110f1f",
+    "foreground": "#f1ecff",
+    "primary": "#a78bfa",
+    "primaryForeground": "#100a20",
+    "codeForeground": "#f472b6",
+    "sidebar": "#0c0a17",
+    "sidebarStrong": "#080610",
+    "card": "#1b1730",
+    "cardStrong": "#241f3f",
+    "homeGlow": "#a78bfa44",
+    "border": "#a78bfa2a",
+    "borderStrong": "#a78bfa56",
+    "cardBorder": "#a78bfa38",
+    "cardBorderStrong": "#a78bfa68",
+    "link": "#7dd3fc",
+    "success": "#6ee7b7",
+    "warning": "#fde047",
+    "error": "#fb7185"
+  },
+  "syntax": {
+    "comment": "#948ab5",
+    "punctuation": "#b8aed6",
+    "property": "#c4b5fd",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#f472b6",
+    "constant": "#fde047",
+    "number": "#fbbf24",
+    "string": "#86efac",
+    "attrName": "#fcd34d",
+    "builtin": "#7dd3fc",
+    "operator": "#f472b6",
+    "variable": "#f1ecff",
+    "attrValue": "#a5f3fc",
+    "keyword": "#c084fc",
+    "function": "#7dd3fc",
+    "className": "#fde047",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-02-gemini-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/chat-02-gemini-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.24
+    },
+    "chatColumn": {
+      "src": "assets/col-02-gemini-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

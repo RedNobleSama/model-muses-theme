@@ -1,0 +1,62 @@
+{
+  "id": "08-grok-dark",
+  "label": "Muse · Grok",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111013",
+    "foreground": "#f5f2eb",
+    "primary": "#f0c15a",
+    "primaryForeground": "#171105",
+    "codeForeground": "#fb7185",
+    "sidebar": "#0b0a0d",
+    "sidebarStrong": "#060508",
+    "card": "#1b191f",
+    "cardStrong": "#25222a",
+    "homeGlow": "#f0c15a3b",
+    "border": "#f0c15a28",
+    "borderStrong": "#f0c15a54",
+    "cardBorder": "#f0c15a36",
+    "cardBorderStrong": "#f0c15a66",
+    "link": "#60a5fa",
+    "success": "#6ee7b7",
+    "warning": "#f5c451",
+    "error": "#fb7185"
+  },
+  "syntax": {
+    "comment": "#968e86",
+    "punctuation": "#bab2a8",
+    "property": "#fcd34d",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#fb7185",
+    "constant": "#fde047",
+    "number": "#f0c15a",
+    "string": "#86efac",
+    "attrName": "#fcd34d",
+    "builtin": "#60a5fa",
+    "operator": "#fb7185",
+    "variable": "#f5f2eb",
+    "attrValue": "#93c5fd",
+    "keyword": "#f0c15a",
+    "function": "#60a5fa",
+    "className": "#fde68a",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-08-grok-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/chat-08-grok-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.24
+    },
+    "chatColumn": {
+      "src": "assets/col-08-grok-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

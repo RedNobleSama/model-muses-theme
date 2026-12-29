@@ -1,0 +1,62 @@
+{
+  "id": "06-gpt-light",
+  "label": "Muse · GPT",
+  "mode": "light",
+  "seeds": {
+    "background": "#f5faf8",
+    "foreground": "#132622",
+    "primary": "#047857",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#6d28d9",
+    "sidebar": "#eaf3f0",
+    "sidebarStrong": "#ddece7",
+    "card": "#ffffff",
+    "cardStrong": "#fafefd",
+    "homeGlow": "#10b9812b",
+    "border": "#04785722",
+    "borderStrong": "#04785748",
+    "cardBorder": "#0478572c",
+    "cardBorderStrong": "#04785756",
+    "link": "#0f766e",
+    "success": "#047857",
+    "warning": "#a16207",
+    "error": "#be123c"
+  },
+  "syntax": {
+    "comment": "#52706a",
+    "punctuation": "#405c56",
+    "property": "#047857",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#0f766e",
+    "constant": "#a16207",
+    "number": "#6d28d9",
+    "string": "#047857",
+    "attrName": "#0f766e",
+    "builtin": "#0369a1",
+    "operator": "#047857",
+    "variable": "#132622",
+    "attrValue": "#0369a1",
+    "keyword": "#6d28d9",
+    "function": "#0f766e",
+    "className": "#92400e",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-06-gpt-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.93
+    },
+    "chat": {
+      "src": "assets/chat-06-gpt-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.2
+    },
+    "chatColumn": {
+      "src": "assets/col-06-gpt-light.svg",
+      "rendering": "auto",
+      "opacity": 0.84
+    }
+  }
+}

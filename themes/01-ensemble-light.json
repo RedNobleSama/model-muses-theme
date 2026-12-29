@@ -1,0 +1,62 @@
+{
+  "id": "01-ensemble-light",
+  "label": "Model Muses 群像",
+  "mode": "light",
+  "seeds": {
+    "background": "#f2f5ff",
+    "foreground": "#161d3d",
+    "primary": "#4f46e5",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#be185d",
+    "sidebar": "#dfe6fd",
+    "sidebarStrong": "#cfd9fc",
+    "card": "#ffffff",
+    "cardStrong": "#fafbff",
+    "homeGlow": "#6366f158",
+    "border": "#4f46e54d",
+    "borderStrong": "#4f46e580",
+    "cardBorder": "#6366f166",
+    "cardBorderStrong": "#4f46e599",
+    "link": "#1d4ed8",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c"
+  },
+  "syntax": {
+    "comment": "#53608a",
+    "punctuation": "#414e78",
+    "property": "#4338ca",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#be185d",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#047857",
+    "attrName": "#9a3412",
+    "builtin": "#0369a1",
+    "operator": "#be185d",
+    "variable": "#161d3d",
+    "attrValue": "#0f766e",
+    "keyword": "#6d28d9",
+    "function": "#1d4ed8",
+    "className": "#92400e",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-01-ensemble-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/chat-01-ensemble-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.82
+    },
+    "chatColumn": {
+      "src": "assets/col-01-ensemble-light.svg",
+      "rendering": "auto",
+      "opacity": 1.0
+    }
+  }
+}

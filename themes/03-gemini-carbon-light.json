@@ -1,0 +1,62 @@
+{
+  "id": "03-gemini-carbon-light",
+  "label": "Muse · Gemini Carbon",
+  "mode": "light",
+  "seeds": {
+    "background": "#f1f6fc",
+    "foreground": "#111829",
+    "primary": "#0369a1",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#a21caf",
+    "sidebar": "#dce8f6",
+    "sidebarStrong": "#cbdcf1",
+    "card": "#ffffff",
+    "cardStrong": "#f8fbff",
+    "homeGlow": "#0284c752",
+    "border": "#0284c74d",
+    "borderStrong": "#0284c780",
+    "cardBorder": "#7c3aed66",
+    "cardBorderStrong": "#6d28d999",
+    "link": "#0369a1",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c"
+  },
+  "syntax": {
+    "comment": "#525f7a",
+    "punctuation": "#404d66",
+    "property": "#0369a1",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#a21caf",
+    "constant": "#b45309",
+    "number": "#c2410c",
+    "string": "#047857",
+    "attrName": "#6d28d9",
+    "builtin": "#0369a1",
+    "operator": "#a21caf",
+    "variable": "#111829",
+    "attrValue": "#0f766e",
+    "keyword": "#5b21b6",
+    "function": "#0369a1",
+    "className": "#92400e",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-03-gemini-carbon-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/chat-03-gemini-carbon-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.82
+    },
+    "chatColumn": {
+      "src": "assets/col-03-gemini-carbon-light.svg",
+      "rendering": "auto",
+      "opacity": 1.0
+    }
+  }
+}

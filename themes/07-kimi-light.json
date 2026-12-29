@@ -1,0 +1,62 @@
+{
+  "id": "07-kimi-light",
+  "label": "Muse · Kimi",
+  "mode": "light",
+  "seeds": {
+    "background": "#f5f7fc",
+    "foreground": "#161d38",
+    "primary": "#3730a3",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#0369a1",
+    "sidebar": "#eaedf8",
+    "sidebarStrong": "#dfe4f5",
+    "card": "#ffffff",
+    "cardStrong": "#fbfcff",
+    "homeGlow": "#4f46e52b",
+    "border": "#3730a322",
+    "borderStrong": "#3730a348",
+    "cardBorder": "#3730a32c",
+    "cardBorderStrong": "#3730a356",
+    "link": "#1d4ed8",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c"
+  },
+  "syntax": {
+    "comment": "#586387",
+    "punctuation": "#465173",
+    "property": "#3730a3",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#be185d",
+    "constant": "#b45309",
+    "number": "#0369a1",
+    "string": "#047857",
+    "attrName": "#6d28d9",
+    "builtin": "#0369a1",
+    "operator": "#be185d",
+    "variable": "#161d38",
+    "attrValue": "#0f766e",
+    "keyword": "#5b21b6",
+    "function": "#1d4ed8",
+    "className": "#92400e",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-07-kimi-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.93
+    },
+    "chat": {
+      "src": "assets/chat-07-kimi-light.jpg",
+      "rendering": "auto",
+      "opacity": 0.2
+    },
+    "chatColumn": {
+      "src": "assets/col-07-kimi-light.svg",
+      "rendering": "auto",
+      "opacity": 0.84
+    }
+  }
+}

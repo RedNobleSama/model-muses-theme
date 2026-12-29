@@ -1,0 +1,62 @@
+{
+  "id": "03-gemini-carbon-dark",
+  "label": "Muse · Gemini Carbon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#07090e",
+    "foreground": "#f1f5fb",
+    "primary": "#38bdf8",
+    "primaryForeground": "#04131c",
+    "codeForeground": "#e879f9",
+    "sidebar": "#0e131f",
+    "sidebarStrong": "#090d16",
+    "card": "#141b2b",
+    "cardStrong": "#1c263b",
+    "homeGlow": "#38bdf880",
+    "border": "#38bdf868",
+    "borderStrong": "#38bdf8a0",
+    "cardBorder": "#c084fc88",
+    "cardBorderStrong": "#e879f9b8",
+    "link": "#67e8f9",
+    "success": "#34d399",
+    "warning": "#facc15",
+    "error": "#fb7185"
+  },
+  "syntax": {
+    "comment": "#8c99b5",
+    "punctuation": "#b2bfd9",
+    "property": "#67e8f9",
+    "deleted": "#fb7185",
+    "inserted": "#34d399",
+    "tag": "#f472b6",
+    "constant": "#fde047",
+    "number": "#fb923c",
+    "string": "#6ee7b7",
+    "attrName": "#e879f9",
+    "builtin": "#38bdf8",
+    "operator": "#f472b6",
+    "variable": "#f1f5fb",
+    "attrValue": "#a5f3fc",
+    "keyword": "#d8b4fe",
+    "function": "#38bdf8",
+    "className": "#facc15",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-03-gemini-carbon-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/chat-03-gemini-carbon-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chatColumn": {
+      "src": "assets/col-03-gemini-carbon-dark.svg",
+      "rendering": "auto",
+      "opacity": 1.0
+    }
+  }
+}

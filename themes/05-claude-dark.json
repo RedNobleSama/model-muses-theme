@@ -1,0 +1,62 @@
+{
+  "id": "05-claude-dark",
+  "label": "Muse · Claude",
+  "mode": "dark",
+  "seeds": {
+    "background": "#170f0a",
+    "foreground": "#fbf2e8",
+    "primary": "#f08c4b",
+    "primaryForeground": "#1a0d05",
+    "codeForeground": "#fcd34d",
+    "sidebar": "#241710",
+    "sidebarStrong": "#1c110b",
+    "card": "#2e1f15",
+    "cardStrong": "#3b281c",
+    "homeGlow": "#f08c4b80",
+    "border": "#e88a546e",
+    "borderStrong": "#f08c4ba6",
+    "cardBorder": "#f5c26b84",
+    "cardBorderStrong": "#fcd34dba",
+    "link": "#fdba74",
+    "success": "#86efac",
+    "warning": "#fde047",
+    "error": "#fca5a5"
+  },
+  "syntax": {
+    "comment": "#b89f8a",
+    "punctuation": "#d6bfab",
+    "property": "#fdba74",
+    "deleted": "#fca5a5",
+    "inserted": "#86efac",
+    "tag": "#fb923c",
+    "constant": "#fde047",
+    "number": "#fcd34d",
+    "string": "#a7f3d0",
+    "attrName": "#fcd34d",
+    "builtin": "#93c5fd",
+    "operator": "#f08c4b",
+    "variable": "#fbf2e8",
+    "attrValue": "#fed7aa",
+    "keyword": "#f59e56",
+    "function": "#fcd34d",
+    "className": "#fde68a",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-05-claude-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/chat-05-claude-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chatColumn": {
+      "src": "assets/col-05-claude-dark.svg",
+      "rendering": "auto",
+      "opacity": 1.0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171b33"/>
+      <stop offset="55%" stop-color="#1f1838"/>
+      <stop offset="100%" stop-color="#101a2e"/>
+    </linearGradient>
+    <linearGradient id="prismRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="35%" stop-color="#c084fc"/>
+      <stop offset="70%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#f5c26b"/>
+    </linearGradient>
+    <linearGradient id="starCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% empty margin baked in (14..114) -->
+  <rect x="14" y="14" width="100" height="100" rx="26" fill="url(#bgBadge)" stroke="url(#prismRing)" stroke-width="3.5"/>
+  <!-- Orbital prism ring -->
+  <ellipse cx="64" cy="64" rx="34" ry="15" transform="rotate(-28 64 64)" fill="none" stroke="url(#prismRing)" stroke-width="2.4" stroke-opacity="0.88"/>
+  <!-- Central four-point Muse star -->
+  <path d="M64 31 Q68 58 95 64 Q68 70 64 97 Q60 70 33 64 Q60 58 64 31 Z" fill="url(#starCore)"/>
+  <!-- Three orbiting model-muse spectrum nodes (DeepSeek Blue, Claude Amber, GPT Mint) -->
+  <circle cx="38" cy="46" r="4.5" fill="#60a5fa"/>
+  <circle cx="91" cy="43" r="4.5" fill="#e88a54"/>
+  <circle cx="88" cy="84" r="4.5" fill="#34d399"/>
+</svg>

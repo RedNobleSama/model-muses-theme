@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="edgeLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#93c5fd" stop-opacity="0.26"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.18"/>
+      <stop offset="80%" stop-color="#67e8f9" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pulseA {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.78; }
+    }
+    @keyframes pulseB {
+      0%, 100% { opacity: 0.16; }
+      50% { opacity: 0.64; }
+    }
+    .p1 { animation: pulseA 5.2s ease-in-out infinite; }
+    .p2 { animation: pulseB 6.6s ease-in-out 1.5s infinite; }
+    .p3 { animation: pulseA 5.9s ease-in-out 2.9s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .p1, .p2, .p3 { animation: none; opacity: 0.45; }
+    }
+  </style>
+  <!-- Reading-column hairline borders -->
+  <rect x="0" y="0" width="1.2" height="100%" fill="url(#edgeLine)"/>
+  <rect x="100%" y="0" width="1.2" height="100%" transform="translate(-1.2, 0)" fill="url(#edgeLine)"/>
+  <!-- Left edge anchored motifs (distortion-free at any column width) -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 80 900" preserveAspectRatio="xMinYMid meet">
+    <!-- Crescent moon, prism triangle & subtle rainbow refraction -->
+    <path class="p1" d="M22 108 A10.5 10.5 0 1 0 22 129 A8 8 0 1 1 22 108 Z" fill="url(#g1)"/>
+    <polygon class="p2" points="18,342 29,362 7,362" fill="none" stroke="#93c5fd" stroke-width="1.2"/>
+    <line class="p3" x1="24" y1="354" x2="40" y2="348" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.55"/>
+    <line class="p3" x1="25" y1="357" x2="41" y2="357" stroke="#34d399" stroke-width="1.1" stroke-opacity="0.55"/>
+    <line class="p3" x1="24" y1="360" x2="40" y2="366" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.55"/>
+    <path class="p1" d="M12 580 Q20 572 28 580 T44 580" fill="none" stroke="#c4b5fd" stroke-width="1" stroke-opacity="0.45"/>
+    <circle class="p2" cx="18" cy="742" r="2.4" fill="#93c5fd"/>
+  </svg>
+  <!-- Right edge anchored motifs -->
+  <svg x="0" y="0" width="100%" height="100%" viewBox="0 0 80 900" preserveAspectRatio="xMaxYMid meet">
+    <polygon class="p1" points="62,158 73,178 51,178" fill="none" stroke="#c4b5fd" stroke-width="1.2"/>
+    <line class="p2" x1="56" y1="170" x2="40" y2="164" stroke="#f472b6" stroke-width="1.1" stroke-opacity="0.55"/>
+    <line class="p2" x1="55" y1="173" x2="39" y2="173" stroke="#fbbf24" stroke-width="1.1" stroke-opacity="0.55"/>
+    <line class="p2" x1="56" y1="176" x2="40" y2="182" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.55"/>
+    <path class="p3" d="M64 468 A10.5 10.5 0 1 0 64 489 A8 8 0 1 1 64 468 Z" fill="url(#g1)"/>
+    <circle class="p1" cx="60" cy="696" r="2.2" fill="#c4b5fd"/>
+    <circle class="p2" cx="66" cy="788" r="1.8" fill="#93c5fd"/>
+  </svg>
+</svg>

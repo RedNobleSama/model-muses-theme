@@ -1,0 +1,62 @@
+{
+  "id": "01-ensemble-dark",
+  "label": "Model Muses 群像",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a0e21",
+    "foreground": "#f0f4ff",
+    "primary": "#a78bfa",
+    "primaryForeground": "#0a071a",
+    "codeForeground": "#f472b6",
+    "sidebar": "#101736",
+    "sidebarStrong": "#0a1029",
+    "card": "#182247",
+    "cardStrong": "#202d5c",
+    "homeGlow": "#818cf888",
+    "border": "#60a5fa68",
+    "borderStrong": "#60a5fa99",
+    "cardBorder": "#a78bfa88",
+    "cardBorderStrong": "#c4b5fdba",
+    "link": "#38bdf8",
+    "success": "#34d399",
+    "warning": "#fde047",
+    "error": "#fb7185"
+  },
+  "syntax": {
+    "comment": "#96a6d4",
+    "punctuation": "#b8c6eb",
+    "property": "#93c5fd",
+    "deleted": "#fb7185",
+    "inserted": "#34d399",
+    "tag": "#f472b6",
+    "constant": "#fde047",
+    "number": "#fbbf24",
+    "string": "#6ee7b7",
+    "attrName": "#fcd34d",
+    "builtin": "#38bdf8",
+    "operator": "#f472b6",
+    "variable": "#f0f4ff",
+    "attrValue": "#a5f3fc",
+    "keyword": "#c084fc",
+    "function": "#60a5fa",
+    "className": "#fde047",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-01-ensemble-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/chat-01-ensemble-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chatColumn": {
+      "src": "assets/col-01-ensemble-dark.svg",
+      "rendering": "auto",
+      "opacity": 1.0
+    }
+  }
+}
